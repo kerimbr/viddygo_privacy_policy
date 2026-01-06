@@ -2,61 +2,236 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <title>Kullanım Şartları</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ViddyGo - Kullanım Şartları</title>
+
     <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-            line-height: 1.5;
-            padding: 16px;
+        * {
             margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        /* Language bar (same look/weight as Privacy Policy) */
+        .lang-bar {
+            max-width: 900px;
+            margin: 0 auto 14px auto;
             background-color: #ffffff;
-            color: #111111;
+            padding: 12px 14px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.10);
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            justify-content: flex-end;
+            position: sticky;
+            top: 12px;
+            z-index: 10;
         }
+
+        .lang-label {
+            margin-right: auto;
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        .lang-btn {
+            appearance: none;
+            border: 1px solid rgba(0,0,0,0.18);
+            background: #fff;
+            color: #111;
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 0.95em;
+            cursor: pointer;
+            box-shadow: 0 1px 1px rgba(0,0,0,0.06);
+        }
+
+        .lang-btn:hover {
+            border-color: rgba(107,70,193,0.55);
+        }
+
+        .lang-btn.is-active {
+            border-color: #6b46c1;
+            color: #6b46c1;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
         h1 {
-            font-size: 1.4rem;
-            margin-bottom: 0.25rem;
+            color: #6b46c1;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            border-bottom: 3px solid #6b46c1;
+            padding-bottom: 10px;
         }
-        .updated {
-            font-size: 0.9rem;
-            color: #666666;
-            margin-bottom: 1.5rem;
-        }
+
         h2 {
-            font-size: 1.05rem;
-            margin-top: 1.2rem;
-            margin-bottom: 0.3rem;
+            color: #7c3aed;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-top: 20px;
         }
+
         p {
-            margin: 0 0 0.6rem 0;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+            font-size: 0.95em;
+        }
+
+        .highlight {
+            background-color: #fef3c7;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+            border-left: 4px solid #f59e0b;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
         }
     </style>
 </head>
+
 <body>
 
-    <h1>KULLANIM ŞARTLARI</h1>
-    <div class="updated">Son Güncelleme: 02.12.2025</div>
+    <div class="lang-bar" role="navigation" aria-label="Language switcher">
+        <div class="lang-label">Dil / Language</div>
+        <button type="button" class="lang-btn is-active" data-lang="tr">Türkçe</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+    </div>
 
-    <p>Bu uygulamayı kullanarak aşağıdaki şartları kabul etmiş olursunuz.</p>
+    <!-- ===================== TR ===================== -->
+    <div class="lang lang-tr" lang="tr">
+        <div class="container">
+            <h1>KULLANIM ŞARTLARI</h1>
+            <div class="last-updated">Son Güncelleme: 02.12.2025</div>
 
-    <h2>1. Genel Kullanım</h2>
-    <p>Uygulama yalnızca kişisel ve yasal amaçlarla kullanılabilir. Üçüncü taraf içeriklerine erişirken ilgili platformların kendi kullanım şartlarına uymak sizin sorumluluğunuzdadır.</p>
+            <div class="section">
+                <div class="highlight">
+                    <strong>Önemli:</strong> Bu uygulamayı kullanarak aşağıdaki şartları kabul etmiş olursunuz.
+                </div>
 
-    <h2>2. İçerik ve Sorumluluk</h2>
-    <p>Uygulama herhangi bir üçüncü taraf içeriğini barındırmaz, saklamaz veya dağıtmaz.</p>
-    <p>Uygulamada gördüğünüz içerik ve bu içeriklerle yaptığınız işlemlerden tamamen siz sorumlusunuzdur.</p>
+                <h2>1. Genel Kullanım</h2>
+                <p>Uygulama yalnızca kişisel ve yasal amaçlarla kullanılabilir. Üçüncü taraf içeriklerine erişirken ilgili platformların kendi kullanım şartlarına uymak sizin sorumluluğunuzdadır.</p>
 
-    <h2>3. Fikri Mülkiyet</h2>
-    <p>Tüm marka ve içerik hakları ilgili sahiplerine aittir. Uygulama bu servislerle bağlantılı veya onaylanmış değildir.</p>
+                <h2>2. İçerik ve Sorumluluk</h2>
+                <p>Uygulama herhangi bir üçüncü taraf içeriğini barındırmaz, saklamaz veya dağıtmaz.</p>
+                <p>Uygulamada gördüğünüz içerik ve bu içeriklerle yaptığınız işlemlerden tamamen siz sorumlusunuzdur.</p>
 
-    <h2>4. Yasaklı Kullanım</h2>
-    <p>Uygulamayı üçüncü taraf servislerin kısıtlamalarını, telif haklarını veya teknik korumalarını ihlal edecek şekilde kullanamazsınız.</p>
+                <h2>3. Fikri Mülkiyet</h2>
+                <p>Tüm marka ve içerik hakları ilgili sahiplerine aittir. Uygulama bu servislerle bağlantılı veya onaylanmış değildir.</p>
 
-    <h2>5. Gizlilik</h2>
-    <p>Kullanım; Gizlilik Politikası kapsamında değerlendirilir.</p>
+                <h2>4. Yasaklı Kullanım</h2>
+                <p>Uygulamayı üçüncü taraf servislerin kısıtlamalarını, telif haklarını veya teknik korumalarını ihlal edecek şekilde kullanamazsınız.</p>
 
-    <h2>6. Değişiklik Hakkı</h2>
-    <p>Bu şartlar gerektiğinde güncellenebilir. Uygulamayı kullanmaya devam etmek güncellemeleri kabul ettiğiniz anlamına gelir.</p>
+                <h2>5. Gizlilik</h2>
+                <p>Kullanım; Gizlilik Politikası kapsamında değerlendirilir.</p>
+
+                <h2>6. Değişiklik Hakkı</h2>
+                <p>Bu şartlar gerektiğinde güncellenebilir. Uygulamayı kullanmaya devam etmek güncellemeleri kabul ettiğiniz anlamına gelir.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== EN ===================== -->
+    <div class="lang lang-en" lang="en" hidden>
+        <div class="container">
+            <h1>TERMS OF USE</h1>
+            <div class="last-updated">Last Updated: 02.12.2025</div>
+
+            <div class="section">
+                <div class="highlight">
+                    <strong>Important:</strong> By using this application, you agree to the terms below.
+                </div>
+
+                <h2>1. General Use</h2>
+                <p>The application may only be used for personal and lawful purposes. When accessing third-party content, it is your responsibility to comply with the relevant platform’s terms of use.</p>
+
+                <h2>2. Content and Responsibility</h2>
+                <p>The application does not host, store, or distribute any third-party content.</p>
+                <p>You are solely responsible for the content you view in the application and for any actions you take in relation to that content.</p>
+
+                <h2>3. Intellectual Property</h2>
+                <p>All trademark and content rights belong to their respective owners. The application is not affiliated with or endorsed by these services.</p>
+
+                <h2>4. Prohibited Use</h2>
+                <p>You may not use the application in a way that violates third-party service restrictions, copyrights, or technical protection measures.</p>
+
+                <h2>5. Privacy</h2>
+                <p>Use of the application is governed by the Privacy Policy.</p>
+
+                <h2>6. Right to Modify</h2>
+                <p>These terms may be updated when necessary. Continuing to use the application means you accept the updates.</p>
+            </div>
+        </div>
+    </div>
+
+<script>
+  (function () {
+    const buttons = document.querySelectorAll(".lang-btn");
+    const tr = document.querySelector(".lang-tr");
+    const en = document.querySelector(".lang-en");
+
+    function setLang(lang) {
+      const isTR = lang === "tr";
+      tr.hidden = !isTR;
+      en.hidden = isTR;
+
+      buttons.forEach(b => b.classList.toggle("is-active", b.dataset.lang === lang));
+      try { localStorage.setItem("viddygo_lang", lang); } catch (_) {}
+    }
+
+    buttons.forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+
+    // Default: TR (ignore any previously saved value)
+    setLang("tr");
+  })();
+</script>
+
+
+
+
+
+
+
 
 </body>
 </html>

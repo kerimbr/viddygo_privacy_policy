@@ -10,7 +10,7 @@
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
@@ -18,7 +18,36 @@
             background-color: #f5f5f5;
             padding: 20px;
         }
-        
+
+        /* Language bar */
+        .lang-bar {
+            max-width: 900px;
+            margin: 0 auto 14px auto;
+            background-color: #ffffff;
+            padding: 12px 14px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        .lang-btn {
+            appearance: none;
+            border: 1px solid rgba(0,0,0,0.12);
+            background: #fff;
+            color: #111;
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 0.95em;
+            cursor: pointer;
+        }
+        .lang-btn.is-active {
+            border-color: #6b46c1;
+            color: #6b46c1;
+            font-weight: 600;
+        }
+
         .container {
             max-width: 900px;
             margin: 0 auto;
@@ -27,7 +56,7 @@
             border-radius: 8px;
             box-shadow: 0 2px 4px rgba(0,0,0,0.1);
         }
-        
+
         h1 {
             color: #6b46c1;
             font-size: 2.5em;
@@ -35,7 +64,7 @@
             border-bottom: 3px solid #6b46c1;
             padding-bottom: 10px;
         }
-        
+
         h2 {
             color: #7c3aed;
             font-size: 1.8em;
@@ -43,35 +72,35 @@
             margin-bottom: 15px;
             padding-top: 20px;
         }
-        
+
         h3 {
             color: #8b5cf6;
             font-size: 1.3em;
             margin-top: 20px;
             margin-bottom: 10px;
         }
-        
+
         p {
             margin-bottom: 15px;
             text-align: justify;
         }
-        
+
         ul, ol {
             margin-left: 30px;
             margin-bottom: 15px;
         }
-        
+
         li {
             margin-bottom: 8px;
         }
-        
+
         .last-updated {
             color: #666;
             font-style: italic;
             margin-bottom: 30px;
             font-size: 0.95em;
         }
-        
+
         .contact-info {
             background-color: #f3f4f6;
             padding: 20px;
@@ -79,20 +108,20 @@
             margin-top: 30px;
             border-left: 4px solid #6b46c1;
         }
-        
+
         .contact-info h3 {
             margin-top: 0;
         }
-        
+
         a {
             color: #6b46c1;
             text-decoration: none;
         }
-        
+
         a:hover {
             text-decoration: underline;
         }
-        
+
         .highlight {
             background-color: #fef3c7;
             padding: 15px;
@@ -100,20 +129,20 @@
             margin: 20px 0;
             border-left: 4px solid #f59e0b;
         }
-        
+
         .section {
             margin-bottom: 30px;
         }
-        
+
         @media (max-width: 768px) {
             .container {
                 padding: 20px;
             }
-            
+
             h1 {
                 font-size: 2em;
             }
-            
+
             h2 {
                 font-size: 1.5em;
             }
@@ -121,255 +150,533 @@
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Gizlilik Politikası</h1>
-        <p class="last-updated">Son Güncelleme: 2024</p>
-        
-        <div class="section">
-            <p>
-                ViddyGo olarak, kullanıcılarımızın gizliliğini korumayı taahhüt ediyoruz. 
-                Bu Gizlilik Politikası, ViddyGo mobil uygulamasını kullandığınızda hangi bilgileri topladığımızı, 
-                bu bilgileri nasıl kullandığımızı, paylaştığımızı ve koruduğumuzu açıklamaktadır.
-            </p>
-            
-            <div class="highlight">
-                <strong>Önemli:</strong> Bu uygulamayı kullanarak, bu Gizlilik Politikası'ndaki uygulamalarımızı kabul etmiş olursunuz. 
-                Bu politikayı kabul etmiyorsanız, lütfen uygulamayı kullanmayın.
+
+    <div class="lang-bar" role="navigation" aria-label="Language switcher">
+        <button type="button" class="lang-btn is-active" data-lang="tr">Türkçe</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+    </div>
+
+    <!-- ===================== TR ===================== -->
+    <div class="lang lang-tr" lang="tr">
+        <div class="container">
+            <h1>Gizlilik Politikası</h1>
+            <p class="last-updated">Son Güncelleme: 2024</p>
+
+            <div class="section">
+                <p>
+                    ViddyGo olarak, kullanıcılarımızın gizliliğini korumayı taahhüt ediyoruz.
+                    Bu Gizlilik Politikası, ViddyGo mobil uygulamasını kullandığınızda hangi bilgileri topladığımızı,
+                    bu bilgileri nasıl kullandığımızı, paylaştığımızı ve koruduğumuzu açıklamaktadır.
+                </p>
+
+                <div class="highlight">
+                    <strong>Önemli:</strong> Bu uygulamayı kullanarak, bu Gizlilik Politikası'ndaki uygulamalarımızı kabul etmiş olursunuz.
+                    Bu politikayı kabul etmiyorsanız, lütfen uygulamayı kullanmayın.
+                </div>
             </div>
-        </div>
-        
-        <div class="section">
-            <h2>1. Toplanan Bilgiler</h2>
-            
-            <h3>1.1. Cihazınızda Saklanan Bilgiler</h3>
-            <p>
-                Aşağıdaki bilgiler <strong>yalnızca cihazınızda</strong> saklanır ve hiçbir zaman sunucularımıza veya üçüncü taraflara gönderilmez:
-            </p>
-            <ul>
-                <li><strong>Kimlik Doğrulama Bilgileri:</strong> Sosyal medya platformlarına giriş yaptığınızda, 
-                    bu platformların çerezleri (cookies) ve oturum kimlikleri (session ID) şifrelenmiş olarak cihazınızda saklanır. 
-                    Bu bilgiler yalnızca private içeriklere erişmek ve video indirme işlemlerinizi gerçekleştirmek için kullanılır.</li>
-                <li><strong>İndirilen Videolar:</strong> İndirdiğiniz video dosyaları cihazınızın depolama alanında saklanır.</li>
-                <li><strong>Tarama Geçmişi:</strong> Ziyaret ettiğiniz profil ve sayfa bilgileri cihazınızda saklanır.</li>
-                <li><strong>Uygulama Ayarları:</strong> Dil tercihiniz ve diğer uygulama ayarları cihazınızda saklanır.</li>
-            </ul>
-            
-            <h3>1.2. Otomatik Olarak Toplanan Bilgiler</h3>
-            <p>
-                Uygulamanın düzgün çalışması ve geliştirilmesi için aşağıdaki bilgiler otomatik olarak toplanabilir:
-            </p>
-            <ul>
-                <li><strong>Hata ve Çökme Bilgileri:</strong> Uygulama hataları ve çökmeleri hakkında teknik bilgiler 
-                    (cihaz modeli, Android sürümü, uygulama sürümü, hata mesajları) Firebase Crashlytics servisi aracılığıyla toplanır. 
-                    Bu bilgiler uygulamayı iyileştirmek ve hataları düzeltmek için kullanılır.</li>
-                <li><strong>Reklam Verileri:</strong> Google AdMob, size özelleştirilmiş reklamlar göstermek için reklam kimliği 
-                    ve benzeri bilgileri toplayabilir. Bu bilgiler Google'ın gizlilik politikasına tabidir.</li>
-            </ul>
-            
-            <h3>1.3. Toplanmayan Bilgiler</h3>
-            <p>
-                <strong>Önemli:</strong> Aşağıdaki bilgileri <strong>toplamıyoruz</strong>:
-            </p>
-            <ul>
-                <li>Kişisel kimlik bilgileriniz (ad, soyad, e-posta, telefon numarası)</li>
-                <li>Konum bilgileri</li>
-                <li>İletişim listesi veya kişi bilgileri</li>
-                <li>Sosyal medya şifreleriniz</li>
-                <li>Sosyal medya mesajlarınız veya özel içerikleriniz (yalnızca indirmek istediğiniz içeriklere erişilir)</li>
-            </ul>
-        </div>
-        
-        <div class="section">
-            <h2>2. Bilgilerin Kullanım Amacı</h2>
-            
-            <p>Topladığımız bilgileri aşağıdaki amaçlarla kullanırız:</p>
-            
-            <h3>2.1. Uygulama İşlevselliği</h3>
-            <ul>
-                <li>Sosyal medya platformlarından video indirme işlemlerinizi gerçekleştirmek</li>
-                <li>Private (özel) içeriklere erişim sağlamak için kimlik doğrulama</li>
-                <li>İndirilen videoları görüntülemenizi sağlamak</li>
-                <li>Tarama geçmişinizi saklamak ve görüntülemenizi sağlamak</li>
-            </ul>
-            
-            <h3>2.2. Uygulama İyileştirme</h3>
-            <ul>
-                <li>Uygulama hatalarını tespit etmek ve düzeltmek</li>
-                <li>Uygulama performansını analiz etmek</li>
-                <li>Yeni özellikler geliştirmek</li>
-            </ul>
-            
-            <h3>2.3. Reklamlar</h3>
-            <ul>
-                <li>Size özelleştirilmiş reklamlar göstermek (AdMob aracılığıyla)</li>
-                <li>Premium abonelik satın alma işlemlerini gerçekleştirmek (Google Play Billing)</li>
-            </ul>
-        </div>
-        
-        <div class="section">
-            <h2>3. Bilgi Paylaşımı</h2>
-            
-            <h3>3.1. Üçüncü Taraf Servisler</h3>
-            <p>
-                Uygulamanın çalışması için aşağıdaki üçüncü taraf servislerle sınırlı bilgi paylaşımı yapılabilir:
-            </p>
-            
-            <ul>
-                <li><strong>Google Firebase:</strong> Hata raporlama (Crashlytics) ve uzaktan yapılandırma (Remote Config) 
-                    için Firebase servislerini kullanıyoruz. Firebase'in gizlilik politikası: 
-                    <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
-                    
-                <li><strong>Google AdMob:</strong> Uygulamada reklam gösterimi için Google AdMob kullanıyoruz. 
-                    AdMob'un gizlilik politikası: 
-                    <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
-                    
-                <li><strong>Google Play Billing:</strong> Premium abonelik satın alma işlemleri Google Play Billing servisi 
-                    aracılığıyla gerçekleştirilir. Google Play'in gizlilik politikası: 
-                    <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
-            </ul>
-            
-            <div class="highlight">
-                <strong>Önemli Güvenlik Notu:</strong> Sosyal medya platformlarınıza ait kimlik doğrulama bilgileriniz 
-                (cookies, session ID) <strong>hiçbir zaman</strong> üçüncü taraf servislere veya reklam platformlarına gönderilmez. 
-                Bu bilgiler yalnızca cihazınızda şifrelenmiş olarak saklanır ve sadece video indirme işlemleri için kullanılır.
+
+            <div class="section">
+                <h2>1. Toplanan Bilgiler</h2>
+
+                <h3>1.1. Cihazınızda Saklanan Bilgiler</h3>
+                <p>
+                    Aşağıdaki bilgiler <strong>yalnızca cihazınızda</strong> saklanır ve hiçbir zaman sunucularımıza veya üçüncü taraflara gönderilmez:
+                </p>
+                <ul>
+                    <li><strong>Kimlik Doğrulama Bilgileri:</strong> Sosyal medya platformlarına giriş yaptığınızda,
+                        bu platformların çerezleri (cookies) ve oturum kimlikleri (session ID) şifrelenmiş olarak cihazınızda saklanır.
+                        Bu bilgiler yalnızca private içeriklere erişmek ve video indirme işlemlerinizi gerçekleştirmek için kullanılır.</li>
+                    <li><strong>İndirilen Videolar:</strong> İndirdiğiniz video dosyaları cihazınızın depolama alanında saklanır.</li>
+                    <li><strong>Tarama Geçmişi:</strong> Ziyaret ettiğiniz profil ve sayfa bilgileri cihazınızda saklanır.</li>
+                    <li><strong>Uygulama Ayarları:</strong> Dil tercihiniz ve diğer uygulama ayarları cihazınızda saklanır.</li>
+                </ul>
+
+                <h3>1.2. Otomatik Olarak Toplanan Bilgiler</h3>
+                <p>
+                    Uygulamanın düzgün çalışması ve geliştirilmesi için aşağıdaki bilgiler otomatik olarak toplanabilir:
+                </p>
+                <ul>
+                    <li><strong>Hata ve Çökme Bilgileri:</strong> Uygulama hataları ve çökmeleri hakkında teknik bilgiler
+                        (cihaz modeli, Android sürümü, uygulama sürümü, hata mesajları) Firebase Crashlytics servisi aracılığıyla toplanır.
+                        Bu bilgiler uygulamayı iyileştirmek ve hataları düzeltmek için kullanılır.</li>
+                    <li><strong>Reklam Verileri:</strong> Google AdMob, size özelleştirilmiş reklamlar göstermek için reklam kimliği
+                        ve benzeri bilgileri toplayabilir. Bu bilgiler Google'ın gizlilik politikasına tabidir.</li>
+                </ul>
+
+                <h3>1.3. Toplanmayan Bilgiler</h3>
+                <p>
+                    <strong>Önemli:</strong> Aşağıdaki bilgileri <strong>toplamıyoruz</strong>:
+                </p>
+                <ul>
+                    <li>Kişisel kimlik bilgileriniz (ad, soyad, e-posta, telefon numarası)</li>
+                    <li>Konum bilgileri</li>
+                    <li>İletişim listesi veya kişi bilgileri</li>
+                    <li>Sosyal medya şifreleriniz</li>
+                    <li>Sosyal medya mesajlarınız veya özel içerikleriniz (yalnızca indirmek istediğiniz içeriklere erişilir)</li>
+                </ul>
             </div>
-            
-            <h3>3.2. Yasal Gereklilikler</h3>
-            <p>
-                Yasal bir yükümlülüğümüz olduğunda veya yasal haklarımızı korumak için gerekli olduğunda bilgilerinizi paylaşabiliriz.
-            </p>
-        </div>
-        
-        <div class="section">
-            <h2>4. Veri Güvenliği</h2>
-            
-            <p>
-                Verilerinizin güvenliğini sağlamak için endüstri standardı güvenlik önlemleri kullanıyoruz:
-            </p>
-            
-            <ul>
-                <li><strong>Şifreleme:</strong> Kimlik doğrulama bilgileriniz (cookies, session ID) Android'in 
-                    AES-256-GCM şifreleme teknolojisi kullanılarak cihazınızda şifrelenmiş olarak saklanır.</li>
-                <li><strong>Yerel Depolama:</strong> Hassas bilgiler yalnızca cihazınızda saklanır ve sunucularımıza gönderilmez.</li>
-                <li><strong>Yedekleme Devre Dışı:</strong> Uygulama yedekleme özelliği devre dışı bırakılmıştır 
-                    (allowBackup=false), böylece hassas bilgileriniz bulut yedeklerine dahil edilmez.</li>
-                <li><strong>Güvenli İletişim:</strong> Uygulama, mümkün olduğunca HTTPS protokolü üzerinden iletişim kurar.</li>
-            </ul>
-        </div>
-        
-        <div class="section">
-            <h2>5. İzinler</h2>
-            
-            <p>Uygulamanın çalışması için aşağıdaki izinlere ihtiyaç duyarız:</p>
-            
-            <ul>
-                <li><strong>İnternet:</strong> Video indirme ve platformlara erişim için</li>
-                <li><strong>Ağ Durumu:</strong> İnternet bağlantısını kontrol etmek için</li>
-                <li><strong>Kamera (Opsiyonel):</strong> WebView içinde platformların kamera özelliklerini kullanmak için</li>
-                <li><strong>Mikrofon (Opsiyonel):</strong> WebView içinde platformların ses kayıt özelliklerini kullanmak için</li>
-                <li><strong>Depolama/Medya:</strong> İndirilen videoları cihazınızda saklamak ve görüntülemek için</li>
-            </ul>
-            
-            <p>
-                Bu izinlerden herhangi birini reddedebilirsiniz, ancak bu durumda uygulamanın bazı özellikleri çalışmayabilir.
-            </p>
-        </div>
-        
-        <div class="section">
-            <h2>6. Veri Saklama</h2>
-            
-            <ul>
-                <li><strong>Cihazınızda Saklanan Veriler:</strong> İndirilen videolar, tarama geçmişi ve uygulama ayarları 
-                    cihazınızda saklanır. Bu verileri uygulama ayarlarından istediğiniz zaman silebilirsiniz.</li>
-                <li><strong>Kimlik Doğrulama Bilgileri:</strong> Platform çıkışı yaptığınızda veya uygulamadan 
-                    kimlik doğrulama verilerini temizlediğinizde bu bilgiler silinir.</li>
-                <li><strong>Hata Raporları:</strong> Firebase Crashlytics'te saklanan hata raporları, 
-                    uygulama iyileştirme amaçlı olarak saklanır ve Google'ın veri saklama politikalarına tabidir.</li>
-            </ul>
-        </div>
-        
-        <div class="section">
-            <h2>7. Kullanıcı Hakları</h2>
-            
-            <p>Verilerinizle ilgili aşağıdaki haklara sahipsiniz:</p>
-            
-            <ul>
-                <li><strong>Erişim Hakkı:</strong> Uygulama içinde hangi verilerin saklandığını görebilirsiniz 
-                    (kimlik doğrulama bilgileri, tarama geçmişi vb.)</li>
-                <li><strong>Silme Hakkı:</strong> Uygulama ayarlarından tarama geçmişinizi, kimlik doğrulama verilerinizi 
-                    veya tüm uygulama verilerinizi silebilirsiniz.</li>
-                <li><strong>Düzeltme Hakkı:</strong> Uygulama ayarlarından dil tercihinizi ve diğer ayarları değiştirebilirsiniz.</li>
-                <li><strong>Reklam Tercihleri:</strong> Google AdMob reklam tercihlerinizi Google hesabınız üzerinden yönetebilirsiniz.</li>
-            </ul>
-        </div>
-        
-        <div class="section">
-            <h2>8. Çocukların Gizliliği</h2>
-            
-            <p>
-                Uygulamamız 13 yaş altındaki çocuklardan bilerek kişisel bilgi toplamaz. 13 yaş altındaki bir çocuğun 
-                kişisel bilgilerini topladığımızı fark edersek, bu bilgileri derhal sileriz. 
-                Çocuğunuzun bize kişisel bilgi sağladığını düşünüyorsanız, lütfen bizimle iletişime geçin.
-            </p>
-        </div>
-        
-        <div class="section">
-            <h2>9. Gizlilik Politikası Değişiklikleri</h2>
-            
-            <p>
-                Bu Gizlilik Politikası zaman zaman güncellenebilir. Önemli değişiklikler yaptığımızda, 
-                uygulama içinde bir bildirim göstereceğiz veya politikayı güncelleyeceğiz. 
-                Bu sayfanın "Son Güncelleme" tarihini kontrol ederek en güncel versiyonu görebilirsiniz.
-            </p>
-            
-            <p>
-                Değişikliklerden sonra uygulamayı kullanmaya devam ederseniz, güncellenmiş politikayı kabul etmiş sayılırsınız.
-            </p>
-        </div>
-        
-        <div class="section">
-            <h2>10. Üçüncü Taraf Bağlantılar</h2>
-            
-            <p>
-                Uygulamamız sosyal medya platformlarına (Instagram, Twitter/X, TikTok vb.) erişim sağlar. 
-                Bu platformların kendi gizlilik politikaları ve kullanım koşulları vardır. 
-                Bu platformları kullanırken, onların gizlilik politikalarını da dikkate almanızı öneririz.
-            </p>
-        </div>
-        
-        <div class="section">
-            <h2>11. Uluslararası Veri Transferleri</h2>
-            
-            <p>
-                Kullandığımız üçüncü taraf servisler (Firebase, AdMob) verilerinizi ABD ve diğer ülkelerde işleyebilir. 
-                Bu transferler, ilgili servislerin gizlilik politikaları ve uygun veri koruma önlemleri ile korunmaktadır.
-            </p>
-        </div>
-        
-        <div class="contact-info">
-            <h3>İletişim</h3>
-            <p>
-                Gizlilik Politikamız hakkında sorularınız, endişeleriniz veya verilerinizle ilgili talepleriniz varsa, 
-                lütfen bizimle iletişime geçin:
-            </p>
-            <p>
-                <strong>Uygulama Adı:</strong> ViddyGo<br>
-                <strong>Paket Adı:</strong> com.appism.viddygo<br>
-                <strong>Geliştirici:</strong> Appism
-            </p>
-            <p>
-                Gizlilik konularıyla ilgili sorularınız için lütfen Google Play Store üzerinden bizimle iletişime geçin 
-                veya uygulama içindeki geri bildirim özelliğini kullanın.
-            </p>
-        </div>
-        
-        <div class="section">
-            <p style="text-align: center; margin-top: 40px; color: #666; font-size: 0.9em;">
-                Bu gizlilik politikası Türkçe ve İngilizce olarak mevcuttur. 
-                İki dil arasında farklılık olması durumunda, Türkçe versiyon geçerlidir.
-            </p>
+
+            <div class="section">
+                <h2>2. Bilgilerin Kullanım Amacı</h2>
+
+                <p>Topladığımız bilgileri aşağıdaki amaçlarla kullanırız:</p>
+
+                <h3>2.1. Uygulama İşlevselliği</h3>
+                <ul>
+                    <li>Sosyal medya platformlarından video indirme işlemlerinizi gerçekleştirmek</li>
+                    <li>Private (özel) içeriklere erişim sağlamak için kimlik doğrulama</li>
+                    <li>İndirilen videoları görüntülemenizi sağlamak</li>
+                    <li>Tarama geçmişinizi saklamak ve görüntülemenizi sağlamak</li>
+                </ul>
+
+                <h3>2.2. Uygulama İyileştirme</h3>
+                <ul>
+                    <li>Uygulama hatalarını tespit etmek ve düzeltmek</li>
+                    <li>Uygulama performansını analiz etmek</li>
+                    <li>Yeni özellikler geliştirmek</li>
+                </ul>
+
+                <h3>2.3. Reklamlar</h3>
+                <ul>
+                    <li>Size özelleştirilmiş reklamlar göstermek (AdMob aracılığıyla)</li>
+                    <li>Premium abonelik satın alma işlemlerini gerçekleştirmek (Google Play Billing)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. Bilgi Paylaşımı</h2>
+
+                <h3>3.1. Üçüncü Taraf Servisler</h3>
+                <p>
+                    Uygulamanın çalışması için aşağıdaki üçüncü taraf servislerle sınırlı bilgi paylaşımı yapılabilir:
+                </p>
+
+                <ul>
+                    <li><strong>Google Firebase:</strong> Hata raporlama (Crashlytics) ve uzaktan yapılandırma (Remote Config)
+                        için Firebase servislerini kullanıyoruz. Firebase'in gizlilik politikası:
+                        <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+
+                    <li><strong>Google AdMob:</strong> Uygulamada reklam gösterimi için Google AdMob kullanıyoruz.
+                        AdMob'un gizlilik politikası:
+                        <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+
+                    <li><strong>Google Play Billing:</strong> Premium abonelik satın alma işlemleri Google Play Billing servisi
+                        aracılığıyla gerçekleştirilir. Google Play'in gizlilik politikası:
+                        <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+                </ul>
+
+                <div class="highlight">
+                    <strong>Önemli Güvenlik Notu:</strong> Sosyal medya platformlarınıza ait kimlik doğrulama bilgileriniz
+                    (cookies, session ID) <strong>hiçbir zaman</strong> üçüncü taraf servislere veya reklam platformlarına gönderilmez.
+                    Bu bilgiler yalnızca cihazınızda şifrelenmiş olarak saklanır ve sadece video indirme işlemleri için kullanılır.
+                </div>
+
+                <h3>3.2. Yasal Gereklilikler</h3>
+                <p>
+                    Yasal bir yükümlülüğümüz olduğunda veya yasal haklarımızı korumak için gerekli olduğunda bilgilerinizi paylaşabiliriz.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>4. Veri Güvenliği</h2>
+
+                <p>
+                    Verilerinizin güvenliğini sağlamak için endüstri standardı güvenlik önlemleri kullanıyoruz:
+                </p>
+
+                <ul>
+                    <li><strong>Şifreleme:</strong> Kimlik doğrulama bilgileriniz (cookies, session ID) Android'in
+                        AES-256-GCM şifreleme teknolojisi kullanılarak cihazınızda şifrelenmiş olarak saklanır.</li>
+                    <li><strong>Yerel Depolama:</strong> Hassas bilgiler yalnızca cihazınızda saklanır ve sunucularımıza gönderilmez.</li>
+                    <li><strong>Yedekleme Devre Dışı:</strong> Uygulama yedekleme özelliği devre dışı bırakılmıştır
+                        (allowBackup=false), böylece hassas bilgileriniz bulut yedeklerine dahil edilmez.</li>
+                    <li><strong>Güvenli İletişim:</strong> Uygulama, mümkün olduğunca HTTPS protokolü üzerinden iletişim kurar.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. İzinler</h2>
+
+                <p>Uygulamanın çalışması için aşağıdaki izinlere ihtiyaç duyarız:</p>
+
+                <ul>
+                    <li><strong>İnternet:</strong> Video indirme ve platformlara erişim için</li>
+                    <li><strong>Ağ Durumu:</strong> İnternet bağlantısını kontrol etmek için</li>
+                    <li><strong>Kamera (Opsiyonel):</strong> WebView içinde platformların kamera özelliklerini kullanmak için</li>
+                    <li><strong>Mikrofon (Opsiyonel):</strong> WebView içinde platformların ses kayıt özelliklerini kullanmak için</li>
+                    <li><strong>Depolama/Medya:</strong> İndirilen videoları cihazınızda saklamak ve görüntülemek için</li>
+                </ul>
+
+                <p>
+                    Bu izinlerden herhangi birini reddedebilirsiniz, ancak bu durumda uygulamanın bazı özellikleri çalışmayabilir.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>6. Veri Saklama</h2>
+
+                <ul>
+                    <li><strong>Cihazınızda Saklanan Veriler:</strong> İndirilen videolar, tarama geçmişi ve uygulama ayarları
+                        cihazınızda saklanır. Bu verileri uygulama ayarlarından istediğiniz zaman silebilirsiniz.</li>
+                    <li><strong>Kimlik Doğrulama Bilgileri:</strong> Platform çıkışı yaptığınızda veya uygulamadan
+                        kimlik doğrulama verilerini temizlediğinizde bu bilgiler silinir.</li>
+                    <li><strong>Hata Raporları:</strong> Firebase Crashlytics'te saklanan hata raporları,
+                        uygulama iyileştirme amaçlı olarak saklanır ve Google'ın veri saklama politikalarına tabidir.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. Kullanıcı Hakları</h2>
+
+                <p>Verilerinizle ilgili aşağıdaki haklara sahipsiniz:</p>
+
+                <ul>
+                    <li><strong>Erişim Hakkı:</strong> Uygulama içinde hangi verilerin saklandığını görebilirsiniz
+                        (kimlik doğrulama bilgileri, tarama geçmişi vb.)</li>
+                    <li><strong>Silme Hakkı:</strong> Uygulama ayarlarından tarama geçmişinizi, kimlik doğrulama verilerinizi
+                        veya tüm uygulama verilerinizi silebilirsiniz.</li>
+                    <li><strong>Düzeltme Hakkı:</strong> Uygulama ayarlarından dil tercihinizi ve diğer ayarları değiştirebilirsiniz.</li>
+                    <li><strong>Reklam Tercihleri:</strong> Google AdMob reklam tercihlerinizi Google hesabınız üzerinden yönetebilirsiniz.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. Çocukların Gizliliği</h2>
+
+                <p>
+                    Uygulamamız 13 yaş altındaki çocuklardan bilerek kişisel bilgi toplamaz. 13 yaş altındaki bir çocuğun
+                    kişisel bilgilerini topladığımızı fark edersek, bu bilgileri derhal sileriz.
+                    Çocuğunuzun bize kişisel bilgi sağladığını düşünüyorsanız, lütfen bizimle iletişime geçin.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>9. Gizlilik Politikası Değişiklikleri</h2>
+
+                <p>
+                    Bu Gizlilik Politikası zaman zaman güncellenebilir. Önemli değişiklikler yaptığımızda,
+                    uygulama içinde bir bildirim göstereceğiz veya politikayı güncelleyeceğiz.
+                    Bu sayfanın "Son Güncelleme" tarihini kontrol ederek en güncel versiyonu görebilirsiniz.
+                </p>
+
+                <p>
+                    Değişikliklerden sonra uygulamayı kullanmaya devam ederseniz, güncellenmiş politikayı kabul etmiş sayılırsınız.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>10. Üçüncü Taraf Bağlantılar</h2>
+
+                <p>
+                    Uygulamamız sosyal medya platformlarına (Instagram, Twitter/X, TikTok vb.) erişim sağlar.
+                    Bu platformların kendi gizlilik politikaları ve kullanım koşulları vardır.
+                    Bu platformları kullanırken, onların gizlilik politikalarını da dikkate almanızı öneririz.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>11. Uluslararası Veri Transferleri</h2>
+
+                <p>
+                    Kullandığımız üçüncü taraf servisler (Firebase, AdMob) verilerinizi ABD ve diğer ülkelerde işleyebilir.
+                    Bu transferler, ilgili servislerin gizlilik politikaları ve uygun veri koruma önlemleri ile korunmaktadır.
+                </p>
+            </div>
+
+            <div class="contact-info">
+                <h3>İletişim</h3>
+                <p>
+                    Gizlilik Politikamız hakkında sorularınız, endişeleriniz veya verilerinizle ilgili talepleriniz varsa,
+                    lütfen bizimle iletişime geçin:
+                </p>
+                <p>
+                    <strong>Uygulama Adı:</strong> ViddyGo<br>
+                    <strong>Paket Adı:</strong> com.appism.viddygo<br>
+                    <strong>Geliştirici:</strong> Appism
+                </p>
+                <p>
+                    Gizlilik konularıyla ilgili sorularınız için lütfen Google Play Store üzerinden bizimle iletişime geçin
+                    veya uygulama içindeki geri bildirim özelliğini kullanın.
+                </p>
+            </div>
+
+            <div class="section">
+                <p style="text-align: center; margin-top: 40px; color: #666; font-size: 0.9em;">
+                    Bu gizlilik politikası Türkçe ve İngilizce olarak mevcuttur.
+                    İki dil arasında farklılık olması durumunda, Türkçe versiyon geçerlidir.
+                </p>
+            </div>
         </div>
     </div>
+
+    <!-- ===================== EN ===================== -->
+    <div class="lang lang-en" lang="en" hidden>
+        <div class="container">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last Updated: 2024</p>
+
+            <div class="section">
+                <p>
+                    As ViddyGo, we are committed to protecting the privacy of our users.
+                    This Privacy Policy explains what information we collect when you use the ViddyGo mobile application,
+                    how we use it, share it, and protect it.
+                </p>
+
+                <div class="highlight">
+                    <strong>Important:</strong> By using this application, you accept the practices described in this Privacy Policy.
+                    If you do not accept this policy, please do not use the application.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>1. Information Collected</h2>
+
+                <h3>1.1. Information Stored on Your Device</h3>
+                <p>
+                    The following information is stored <strong>only on your device</strong> and is never transmitted to our servers or to third parties:
+                </p>
+                <ul>
+                    <li><strong>Authentication Information:</strong> When you log in to social media platforms,
+                        those platforms’ cookies and session IDs are stored encrypted on your device.
+                        This information is used only to access private content and to perform your video download operations.</li>
+                    <li><strong>Downloaded Videos:</strong> The video files you download are stored in your device storage.</li>
+                    <li><strong>Browsing History:</strong> Information about profiles and pages you visit is stored on your device.</li>
+                    <li><strong>Application Settings:</strong> Your language preference and other application settings are stored on your device.</li>
+                </ul>
+
+                <h3>1.2. Automatically Collected Information</h3>
+                <p>
+                    For the application to function properly and to improve it, the following information may be collected automatically:
+                </p>
+                <ul>
+                    <li><strong>Error and Crash Information:</strong> Technical information about application errors and crashes
+                        (device model, Android version, app version, error messages) is collected via Firebase Crashlytics.
+                        This information is used to improve the application and fix bugs.</li>
+                    <li><strong>Advertising Data:</strong> Google AdMob may collect the advertising ID and similar information
+                        to show you personalized ads. This information is subject to Google’s privacy policy.</li>
+                </ul>
+
+                <h3>1.3. Information Not Collected</h3>
+                <p>
+                    <strong>Important:</strong> We <strong>do not</strong> collect the following information:
+                </p>
+                <ul>
+                    <li>Your personal identity information (name, surname, email address, phone number)</li>
+                    <li>Location information</li>
+                    <li>Contacts list or contact information</li>
+                    <li>Your social media passwords</li>
+                    <li>Your social media messages or private content (only the content you want to download is accessed)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>2. Purpose of Use of Information</h2>
+
+                <p>We use the information we collect for the following purposes:</p>
+
+                <h3>2.1. Application Functionality</h3>
+                <ul>
+                    <li>To perform your video downloads from social media platforms</li>
+                    <li>Authentication to access private content</li>
+                    <li>To enable you to view downloaded videos</li>
+                    <li>To store and display your browsing history</li>
+                </ul>
+
+                <h3>2.2. Application Improvement</h3>
+                <ul>
+                    <li>To detect and fix application errors</li>
+                    <li>To analyze application performance</li>
+                    <li>To develop new features</li>
+                </ul>
+
+                <h3>2.3. Advertising</h3>
+                <ul>
+                    <li>To show you personalized ads (via AdMob)</li>
+                    <li>To process premium subscription purchases (Google Play Billing)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. Information Sharing</h2>
+
+                <h3>3.1. Third-Party Services</h3>
+                <p>
+                    For the application to operate, limited information may be shared with the following third-party services:
+                </p>
+
+                <ul>
+                    <li><strong>Google Firebase:</strong> We use Firebase services for crash reporting (Crashlytics) and remote configuration (Remote Config).
+                        Firebase privacy policy:
+                        <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+
+                    <li><strong>Google AdMob:</strong> We use Google AdMob to display ads in the application.
+                        AdMob privacy policy:
+                        <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+
+                    <li><strong>Google Play Billing:</strong> Premium subscription purchases are processed via Google Play Billing.
+                        Google Play privacy policy:
+                        <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+                </ul>
+
+                <div class="highlight">
+                    <strong>Important Security Note:</strong> Your social media authentication information
+                    (cookies, session ID) is <strong>never</strong> sent to third-party services or advertising platforms.
+                    This information is stored encrypted only on your device and is used solely for video download operations.
+                </div>
+
+                <h3>3.2. Legal Requirements</h3>
+                <p>
+                    We may share your information when we have a legal obligation or when necessary to protect our legal rights.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>4. Data Security</h2>
+
+                <p>
+                    We use industry-standard security measures to protect your data:
+                </p>
+
+                <ul>
+                    <li><strong>Encryption:</strong> Your authentication information (cookies, session ID) is stored encrypted on your device using Android’s
+                        AES-256-GCM encryption technology.</li>
+                    <li><strong>Local Storage:</strong> Sensitive information is stored only on your device and is not sent to our servers.</li>
+                    <li><strong>Backups Disabled:</strong> Application backup is disabled (allowBackup=false), so your sensitive information is not included in cloud backups.</li>
+                    <li><strong>Secure Communication:</strong> The application communicates over HTTPS whenever possible.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. Permissions</h2>
+
+                <p>The application requires the following permissions to function:</p>
+
+                <ul>
+                    <li><strong>Internet:</strong> To download videos and access platforms</li>
+                    <li><strong>Network State:</strong> To check the internet connection</li>
+                    <li><strong>Camera (Optional):</strong> To use platform camera features within WebView</li>
+                    <li><strong>Microphone (Optional):</strong> To use platform audio recording features within WebView</li>
+                    <li><strong>Storage/Media:</strong> To store and display downloaded videos on your device</li>
+                </ul>
+
+                <p>
+                    You may deny any of these permissions, but some features of the application may not work.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>6. Data Retention</h2>
+
+                <ul>
+                    <li><strong>Data Stored on Your Device:</strong> Downloaded videos, browsing history, and application settings are stored on your device.
+                        You can delete this data at any time from the application settings.</li>
+                    <li><strong>Authentication Information:</strong> This information is deleted when you log out of the platform or clear authentication data within the application.</li>
+                    <li><strong>Crash Reports:</strong> Crash reports stored in Firebase Crashlytics are retained for application improvement purposes and are subject to Google’s data retention policies.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. User Rights</h2>
+
+                <p>You have the following rights regarding your data:</p>
+
+                <ul>
+                    <li><strong>Right of Access:</strong> You can view which data is stored within the application (authentication data, browsing history, etc.).</li>
+                    <li><strong>Right to Delete:</strong> You can delete your browsing history, authentication data, or all application data from the application settings.</li>
+                    <li><strong>Right to Rectification:</strong> You can change your language preference and other settings in the application settings.</li>
+                    <li><strong>Advertising Preferences:</strong> You can manage your Google AdMob advertising preferences through your Google account.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. Children’s Privacy</h2>
+
+                <p>
+                    Our application does not knowingly collect personal information from children under the age of 13.
+                    If we become aware that we have collected personal information from a child under 13, we will delete such information immediately.
+                    If you believe your child has provided personal information to us, please contact us.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>9. Changes to This Privacy Policy</h2>
+
+                <p>
+                    This Privacy Policy may be updated from time to time. When we make significant changes,
+                    we will display a notification within the application or update this policy.
+                    You can check the “Last Updated” date on this page to see the most current version.
+                </p>
+
+                <p>
+                    If you continue using the application after changes, you will be deemed to have accepted the updated policy.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>10. Third-Party Links</h2>
+
+                <p>
+                    Our application provides access to social media platforms (Instagram, Twitter/X, TikTok, etc.).
+                    These platforms have their own privacy policies and terms of use.
+                    When using these platforms, you should also consider their privacy policies.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>11. International Data Transfers</h2>
+
+                <p>
+                    The third-party services we use (Firebase, AdMob) may process your data in the United States and other countries.
+                    Such transfers are protected by the relevant services’ privacy policies and appropriate data protection measures.
+                </p>
+            </div>
+
+            <div class="contact-info">
+                <h3>Contact</h3>
+                <p>
+                    If you have questions, concerns, or requests regarding our Privacy Policy or your data, please contact us:
+                </p>
+                <p>
+                    <strong>App Name:</strong> ViddyGo<br>
+                    <strong>Package Name:</strong> com.appism.viddygo<br>
+                    <strong>Developer:</strong> Appism
+                </p>
+                <p>
+                    For privacy-related questions, please contact us via Google Play Store or use the in-app feedback feature.
+                </p>
+            </div>
+
+            <div class="section">
+                <p style="text-align: center; margin-top: 40px; color: #666; font-size: 0.9em;">
+                    This privacy policy is available in Turkish and English.
+                    In case of any discrepancy between the two languages, the Turkish version shall prevail.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const buttons = document.querySelectorAll(".lang-btn");
+            const tr = document.querySelector(".lang-tr");
+            const en = document.querySelector(".lang-en");
+
+            function setLang(lang) {
+                const isTR = lang === "tr";
+                tr.hidden = !isTR;
+                en.hidden = isTR;
+
+                buttons.forEach(b => b.classList.toggle("is-active", b.dataset.lang === lang));
+                try { localStorage.setItem("viddygo_lang", lang); } catch (_) {}
+            }
+
+            buttons.forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+
+            let saved = "tr";
+            try { saved = localStorage.getItem("viddygo_lang") || "tr"; } catch (_) {}
+            setLang(saved);
+        })();
+    </script>
+
 </body>
 </html>
-
